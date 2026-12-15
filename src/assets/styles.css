@@ -111,6 +111,17 @@ html {
 		flex-direction: column;
 	}
 }
+.visually-hidden {
+	position: absolute !important;
+	overflow: hidden;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	border: 0;
+	clip: rect(0 0 0 0);
+	word-wrap: normal !important;
+}
 
 .separator-container {
 	display: flex;
@@ -231,12 +242,12 @@ hr {
 	margin: calc(var(--spacing) * 8) 0;
 }
 
-/* 
+/*
 ::selection {
 	background-color: var(--color-secondary-faint);
 	color: var(--color-background-darker);
 	font-family: 'Source Code Pro';
-} 
+}
 */
 
 :focus {
